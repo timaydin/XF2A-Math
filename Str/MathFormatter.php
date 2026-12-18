@@ -17,7 +17,7 @@ class MathFormatter
     {
         // TODO: this regex needs to respect tags that disable parsing or tags that disable autolink
         $string = $this->setupPlaceholders($string,
-            '#\[(code|php|html|plain|media|url|img|user|quote|attach)([= ][^\]]*)?](.*)\[/\\1]#siU'
+            '#\[(code|icode|php|html|plain|media|url|img|user|quote|attach)([= ][^\]]*)?](.*)\[/\\1]#siU'
         );
 
         // Locating 'display' delimiters at the top to prevent errors when rendering
